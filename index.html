@@ -1,460 +1,495 @@
 <!DOCTYPE html>
 <html lang="es" class="scroll-smooth">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>CDA - Presentación Institucional 2026</title>
-    <meta name="description" content="Soluciones Confiables desde 1986. Servicios profesionales de IT, Software Factory y QA para LATAM y Europa.">
-    
-    <!-- Google Fonts: Inter (Professional, clean, readable) -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    
-    <!-- Tailwind CSS -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    
-    <!-- FontAwesome for Icons -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>CDA · Presentación Institucional 2026</title>
+<meta name="description" content="CDA · Soluciones confiables desde 1986. Desarrollo, Operaciones IT, Calidad y Fluidez IA para LATAM y Europa." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@200;300;400;500;600;700;800&family=Manrope:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:#0A1B33; --navy-2:#0F2748; --navy-3:#15325C;
+    --lime:#BFD730; --lime-bright:#D9F23A;
+    --orange:#F39200; --cyan:#00A9E0; --blue-deep:#1B75BB;
+    --cream:#F7F2E8; --paper:#FBF8F1;
+    --ink:#0A1B33; --ink-2:#3A4A5F; --ink-3:#6B7A8C;
+    --line-l:#E6DFD0; --line-d:rgba(255,255,255,.14);
+    --fd:'Sora',system-ui,sans-serif; --fb:'Manrope',system-ui,sans-serif; --fm:'JetBrains Mono',monospace;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{font-family:var(--fb);color:var(--ink);background:var(--paper);-webkit-font-smoothing:antialiased;line-height:1.55}
+  img{max-width:100%;display:block}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:1240px;margin:0 auto;padding:0 32px}
+  .eyebrow{font-family:var(--fm);font-size:11px;letter-spacing:.24em;text-transform:uppercase;font-weight:700;color:var(--orange);display:inline-flex;align-items:center;gap:14px}
+  .eyebrow:before{content:"";width:36px;height:1px;background:currentColor}
+  .eyebrow.lime{color:var(--lime-bright)}
+  .eyebrow.lime:before{background:var(--lime-bright)}
 
-    <!-- Configuration & Variables -->
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    colors: {
-                        cda: {
-                            blue: '#007dc4',
-                            orange: '#f6921e',
-                            dark: '#1a202c',
-                            light: '#f8fafc',
-                        }
-                    },
-                    fontFamily: {
-                        sans: ['Inter', 'sans-serif'],
-                    }
-                }
-            }
-        }
-    </script>
+  /* ===== HEADER ===== */
+  header{position:sticky;top:0;background:rgba(251,248,241,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line-l);z-index:50}
+  header .bar{display:flex;justify-content:space-between;align-items:center;padding:18px 0}
+  header .brand img{height:32px;width:auto}
+  header .right{display:flex;align-items:center;gap:18px;font-family:var(--fm);font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--ink-3)}
+  header .tag{background:var(--navy);color:#fff;padding:7px 14px;border-radius:4px;font-weight:600;letter-spacing:.2em}
+  header .hash{color:var(--orange);font-weight:600}
 
-    <style>
-        /* Custom Styles for Printing and Specific Layouts */
-        body {
-            font-family: 'Inter', sans-serif;
-            -webkit-font-smoothing: antialiased;
-        }
-        
-        .cda-gradient-text {
-            background: linear-gradient(90deg, #007dc4 0%, #005a8d 100%);
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-        }
+  /* ===== HERO ===== */
+  .hero{position:relative;padding:120px 0 140px;overflow:hidden;background:var(--paper)}
+  .hero .blob{position:absolute;width:900px;height:900px;right:-280px;top:-280px;background:radial-gradient(circle at 30% 30%,rgba(243,146,0,.16),rgba(243,146,0,0) 60%),radial-gradient(circle at 70% 60%,rgba(0,169,224,.14),rgba(0,169,224,0) 55%);filter:blur(30px);border-radius:50%;pointer-events:none}
+  .hero .grid-lines{position:absolute;inset:0;background-image:linear-gradient(rgba(10,27,51,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(10,27,51,.04) 1px,transparent 1px);background-size:80px 80px;opacity:.7;pointer-events:none}
+  .hero .inner{position:relative;z-index:2;max-width:980px}
+  .hero h1{font-family:var(--fd);font-weight:200;font-size:clamp(56px,8vw,108px);line-height:.92;letter-spacing:-.04em;color:var(--ink);margin-top:24px}
+  .hero h1 b{font-weight:800;color:var(--navy);display:block}
+  .hero h1 em{font-style:italic;font-weight:300;color:var(--blue-deep);display:block}
+  .hero .lead{margin-top:36px;font-family:var(--fd);font-weight:300;font-size:clamp(20px,2.1vw,26px);color:var(--ink-2);max-width:760px;line-height:1.4}
+  .hero .lead b{color:var(--navy);font-weight:600}
+  .hero .pills{display:flex;flex-wrap:wrap;gap:14px;margin-top:48px}
+  .hero .pill{display:inline-flex;align-items:center;gap:14px;background:#fff;border:1px solid var(--line-l);padding:14px 20px;border-radius:8px}
+  .hero .pill .ic{font-family:var(--fd);font-weight:800;font-size:24px;line-height:1;letter-spacing:-.02em;color:var(--orange)}
+  .hero .pill:nth-child(2) .ic{color:var(--cyan)}
+  .hero .pill .t{display:flex;flex-direction:column}
+  .hero .pill .t b{font-family:var(--fd);font-weight:700;font-size:14px;color:var(--navy);letter-spacing:-.005em}
+  .hero .pill .t span{font-family:var(--fm);font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--ink-3);margin-top:2px}
 
-        .deco-pattern {
-            background-image: radial-gradient(#007dc4 1px, transparent 1px);
-            background-size: 20px 20px;
-            opacity: 0.05;
-        }
+  /* ===== METRICS / CIFRAS — navy band ===== */
+  .metrics{background:var(--navy);color:#fff;padding:96px 0;position:relative;overflow:hidden}
+  .metrics .blob{position:absolute;width:700px;height:700px;left:-200px;bottom:-200px;background:radial-gradient(circle at 50% 50%,rgba(191,215,48,.25),rgba(191,215,48,0) 60%);filter:blur(50px);border-radius:50%;pointer-events:none}
+  .metrics h2{font-family:var(--fd);font-weight:200;font-size:clamp(36px,4.5vw,60px);line-height:.95;letter-spacing:-.03em;color:#fff;margin-top:18px;position:relative;z-index:2}
+  .metrics h2 b{font-weight:800;display:block}
+  .metrics .sub{margin-top:18px;color:rgba(255,255,255,.7);font-family:var(--fd);font-weight:300;font-size:20px;max-width:680px;position:relative;z-index:2}
+  .metrics .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:64px;border-top:1px solid var(--line-d);padding-top:32px;position:relative;z-index:2}
+  .metrics .k{padding-right:24px;border-right:1px solid var(--line-d)}
+  .metrics .k:last-child{border-right:none}
+  .metrics .n{font-family:var(--fd);font-weight:200;font-size:clamp(56px,7vw,88px);line-height:.85;letter-spacing:-.04em}
+  .metrics .n b{font-weight:800}
+  .metrics .k:nth-child(1) .n b{color:var(--orange)}
+  .metrics .k:nth-child(2) .n b{color:var(--lime)}
+  .metrics .k:nth-child(3) .n b{color:var(--cyan)}
+  .metrics .k:nth-child(4) .n b{color:#fff}
+  .metrics .l{font-family:var(--fm);font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:rgba(255,255,255,.55);margin-top:14px;font-weight:600}
+  .metrics .d{font-size:13.5px;color:rgba(255,255,255,.65);margin-top:8px;max-width:240px;line-height:1.5}
 
-        @media print {
-            .no-print { display: none; }
-            body { background: white; }
-        }
-    </style>
+  /* ===== 4D PILARES ===== */
+  .pillars{background:var(--cream);padding:120px 0;position:relative}
+  .pillars .head{max-width:980px;margin:0 auto;text-align:center}
+  .pillars h2{font-family:var(--fd);font-weight:200;font-size:clamp(40px,5vw,72px);line-height:.95;letter-spacing:-.03em;color:var(--ink);margin-top:14px}
+  .pillars h2 b{font-weight:800;color:var(--navy);display:block}
+  .pillars h2 em{display:block;font-style:italic;font-weight:300;color:var(--orange);font-size:.42em;line-height:1.3;margin-top:18px}
+  .pillars .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:64px}
+  .pillars .px{background:#fff;border:1px solid var(--line-l);border-radius:18px;padding:32px 28px;display:flex;flex-direction:column;gap:14px;position:relative;overflow:hidden;min-height:340px}
+  .pillars .px:nth-child(1) .num{color:var(--orange)}
+  .pillars .px:nth-child(2) .num{color:var(--lime)}
+  .pillars .px:nth-child(3) .num{color:var(--cyan)}
+  .pillars .px:nth-child(4){background:var(--navy);color:#fff;border-color:var(--navy)}
+  .pillars .px:nth-child(4) .num{color:var(--lime)}
+  .pillars .px .num{font-family:var(--fd);font-weight:800;font-size:48px;line-height:.85;letter-spacing:-.025em}
+  .pillars .px h4{font-family:var(--fd);font-size:24px;font-weight:700;color:var(--navy);line-height:1.15;letter-spacing:-.01em;margin-top:14px}
+  .pillars .px:nth-child(4) h4{color:#fff}
+  .pillars .px p{font-size:14.5px;color:var(--ink-2);line-height:1.6}
+  .pillars .px:nth-child(4) p{color:rgba(255,255,255,.75)}
+  .pillars .px .stack{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto}
+  .pillars .px .stack span{font-family:var(--fm);font-size:10.5px;padding:4px 10px;border:1px solid var(--line-l);border-radius:4px;color:var(--ink-2);letter-spacing:.04em;background:var(--cream)}
+  .pillars .px:nth-child(4) .stack span{border-color:var(--line-d);color:rgba(255,255,255,.8);background:rgba(255,255,255,.04)}
+  .pillars .px .ribbon{position:absolute;top:18px;right:18px;font-family:var(--fm);font-size:9.5px;letter-spacing:.2em;text-transform:uppercase;background:var(--lime);color:var(--navy);padding:4px 10px;border-radius:3px;font-weight:800}
+
+  /* ===== CALIDAD / CERT ===== */
+  .quality{background:var(--paper);padding:120px 0;border-top:1px solid var(--line-l);border-bottom:1px solid var(--line-l)}
+  .quality .row{display:grid;grid-template-columns:1.2fr 1fr;gap:80px;align-items:center}
+  .quality h2{font-family:var(--fd);font-weight:200;font-size:clamp(36px,4.5vw,60px);line-height:.95;letter-spacing:-.03em;color:var(--ink);margin-top:14px}
+  .quality h2 b{font-weight:800;color:var(--navy);display:block}
+  .quality .lead{margin-top:24px;font-size:18px;color:var(--ink-2);line-height:1.55;max-width:560px}
+  .quality ul{list-style:none;margin-top:36px;display:flex;flex-direction:column;gap:18px}
+  .quality ul li{display:flex;gap:20px;padding:20px;background:#fff;border:1px solid var(--line-l);border-radius:10px}
+  .quality ul li .ic{font-family:var(--fd);font-weight:800;font-size:18px;color:var(--lime-bright);background:var(--navy);width:48px;height:48px;display:flex;align-items:center;justify-content:center;border-radius:8px;flex-shrink:0;letter-spacing:-.01em}
+  .quality ul li:nth-child(2) .ic{color:var(--orange)}
+  .quality ul li strong{font-family:var(--fd);font-size:18px;color:var(--navy);font-weight:700;letter-spacing:-.005em;display:block}
+  .quality ul li span{display:block;color:var(--ink-2);font-size:14px;margin-top:4px}
+  .quality .card{background:var(--navy);color:#fff;padding:48px;border-radius:18px;position:relative;overflow:hidden}
+  .quality .card .blob{position:absolute;width:400px;height:400px;right:-150px;bottom:-150px;background:radial-gradient(circle at 50% 50%,rgba(191,215,48,.35),rgba(191,215,48,0) 60%);filter:blur(40px);border-radius:50%}
+  .quality .card .ix{position:relative;z-index:2;font-family:var(--fm);font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--lime);font-weight:700}
+  .quality .card .q{position:relative;z-index:2;font-family:var(--fd);font-weight:300;font-size:24px;line-height:1.4;color:#fff;margin-top:18px;letter-spacing:-.005em}
+  .quality .card .q b{font-weight:700}
+  .quality .card .sig{position:relative;z-index:2;margin-top:32px;padding-top:24px;border-top:1px solid var(--line-d);font-family:var(--fm);font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:rgba(255,255,255,.65)}
+
+  /* ===== CLIENTES ===== */
+  .clients{background:var(--cream);padding:96px 0;text-align:center}
+  .clients h2{font-family:var(--fd);font-weight:200;font-size:clamp(32px,4vw,52px);line-height:.95;letter-spacing:-.03em;color:var(--ink);margin-top:14px}
+  .clients h2 b{font-weight:800;color:var(--navy)}
+  .clients .sub{margin-top:14px;color:var(--ink-2);font-size:16px;max-width:560px;margin-left:auto;margin-right:auto}
+  .clients .card{max-width:920px;margin:48px auto 0;background:#fff;border:1px solid var(--line-l);border-radius:18px;padding:48px}
+  .clients .card img{margin:0 auto;max-width:100%;height:auto}
+
+  /* ===== EXPERIENCIA ===== */
+  .exp{padding:120px 0;background:var(--paper)}
+  .exp .row{display:grid;grid-template-columns:1fr 1.6fr;gap:80px}
+  .exp h2{font-family:var(--fd);font-weight:200;font-size:clamp(36px,4.5vw,60px);line-height:.95;letter-spacing:-.03em;color:var(--ink);margin-top:14px}
+  .exp h2 b{font-weight:800;color:var(--navy);display:block}
+  .exp .lead{margin-top:24px;font-size:16.5px;color:var(--ink-2);line-height:1.6;max-width:380px}
+  .exp .bar{margin-top:32px;height:3px;width:80px;background:var(--orange);border-radius:2px}
+  .exp .grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+  .exp .t{background:#fff;border:1px solid var(--line-l);border-radius:14px;padding:28px;position:relative}
+  .exp .t .ix{font-family:var(--fm);font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--orange);font-weight:700}
+  .exp .t:nth-child(2) .ix{color:var(--lime-bright)}
+  .exp .t:nth-child(3) .ix{color:var(--cyan)}
+  .exp .t:nth-child(4) .ix{color:var(--blue-deep)}
+  .exp .t h4{font-family:var(--fd);font-size:22px;font-weight:700;color:var(--navy);letter-spacing:-.005em;margin-top:10px;line-height:1.2}
+  .exp .t p{font-size:14px;color:var(--ink-2);line-height:1.6;margin-top:10px}
+
+  /* ===== PRESENCIA ===== */
+  .geo{background:var(--navy);color:#fff;padding:120px 0;position:relative;overflow:hidden}
+  .geo .blob{position:absolute;width:1100px;height:1100px;right:-400px;top:-300px;background:radial-gradient(circle at 30% 30%,rgba(0,169,224,.2),rgba(0,169,224,0) 60%),radial-gradient(circle at 70% 60%,rgba(191,215,48,.18),rgba(191,215,48,0) 55%);filter:blur(60px);border-radius:50%;pointer-events:none}
+  .geo .inner{position:relative;z-index:2;text-align:center;max-width:980px;margin:0 auto}
+  .geo h2{font-family:var(--fd);font-weight:200;font-size:clamp(36px,4.5vw,60px);line-height:.95;letter-spacing:-.03em;color:#fff;margin-top:14px}
+  .geo h2 b{font-weight:800;display:block}
+  .geo .sub{margin-top:14px;color:rgba(255,255,255,.7);font-size:18px;max-width:560px;margin-left:auto;margin-right:auto}
+  .geo .countries{display:flex;flex-wrap:wrap;justify-content:center;gap:14px;margin-top:56px}
+  .geo .c{display:inline-flex;align-items:center;gap:12px;background:rgba(255,255,255,.05);border:1px solid var(--line-d);padding:12px 22px;border-radius:999px;font-family:var(--fd);font-weight:500;font-size:15px;letter-spacing:-.005em}
+  .geo .c img{width:24px;height:auto;border-radius:2px}
+  .geo .c.hq{background:var(--lime);color:var(--navy);border-color:var(--lime);font-weight:700}
+  .geo .c.hq .badge{font-family:var(--fm);font-size:9.5px;letter-spacing:.2em;text-transform:uppercase;background:var(--navy);color:var(--lime);padding:3px 8px;border-radius:3px;font-weight:700;margin-left:6px}
+
+  /* ===== POR QUÉ ===== */
+  .why{padding:120px 0;background:var(--cream)}
+  .why .head{text-align:center;max-width:760px;margin:0 auto}
+  .why h2{font-family:var(--fd);font-weight:200;font-size:clamp(40px,5vw,72px);line-height:.95;letter-spacing:-.03em;color:var(--ink);margin-top:14px}
+  .why h2 b{font-weight:800;color:var(--navy)}
+  .why .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:64px}
+  .why .pt{background:#fff;border:1px solid var(--line-l);border-radius:18px;padding:32px;display:flex;flex-direction:column;gap:14px}
+  .why .pt .ix{font-family:var(--fm);font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--orange);font-weight:700}
+  .why .pt:nth-child(2) .ix{color:var(--blue-deep)}
+  .why .pt:nth-child(3) .ix{color:var(--cyan)}
+  .why .pt h4{font-family:var(--fd);font-size:24px;font-weight:700;color:var(--navy);letter-spacing:-.005em;line-height:1.15}
+  .why .pt p{font-size:14.5px;color:var(--ink-2);line-height:1.6}
+  .why .quote{margin:64px auto 0;max-width:900px;text-align:center;padding:48px;background:#fff;border:1px solid var(--line-l);border-radius:18px;position:relative}
+  .why .quote .mark{font-family:var(--fd);font-weight:800;font-size:64px;color:var(--orange);line-height:.6;letter-spacing:-.03em}
+  .why .quote .q{font-family:var(--fd);font-weight:200;font-size:clamp(24px,3vw,40px);line-height:1.2;color:var(--ink);letter-spacing:-.02em;margin-top:18px}
+  .why .quote .q b{font-weight:700;color:var(--navy)}
+  .why .quote .q em{font-style:italic;font-weight:300;color:var(--orange)}
+
+  /* ===== FOOTER ===== */
+  footer{background:var(--paper);padding:80px 0 40px;border-top:1px solid var(--line-l)}
+  footer .row{display:grid;grid-template-columns:1fr 2fr;gap:80px;align-items:start;margin-bottom:48px}
+  footer .brand img{height:36px;width:auto;margin-bottom:18px}
+  footer .brand p{font-size:13px;color:var(--ink-3);max-width:300px;line-height:1.55}
+  footer .links{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  footer .lnk{display:flex;align-items:center;gap:14px;padding:18px;background:#fff;border:1px solid var(--line-l);border-radius:12px;transition:border-color .2s, transform .2s}
+  footer .lnk:hover{border-color:var(--navy);transform:translateY(-2px)}
+  footer .lnk .ic{width:42px;height:42px;background:var(--cream);border-radius:10px;display:flex;align-items:center;justify-content:center;font-family:var(--fd);font-weight:800;font-size:14px;color:var(--navy);letter-spacing:-.01em;flex-shrink:0}
+  footer .lnk:nth-child(2) .ic{background:var(--navy);color:var(--lime-bright)}
+  footer .lnk:nth-child(3) .ic{background:var(--lime);color:var(--navy)}
+  footer .lnk .t{display:flex;flex-direction:column}
+  footer .lnk .t .l{font-family:var(--fm);font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--ink-3);font-weight:600}
+  footer .lnk .t .v{font-family:var(--fd);font-size:14px;font-weight:600;color:var(--navy);margin-top:4px;letter-spacing:-.005em}
+  footer .bot{display:flex;justify-content:space-between;align-items:center;padding-top:24px;border-top:1px solid var(--line-l);font-family:var(--fm);font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--ink-3)}
+
+  /* ===== Responsive ===== */
+  @media (max-width: 980px){
+    .metrics .grid{grid-template-columns:repeat(2,1fr);gap:24px}
+    .metrics .k{border-right:none;border-bottom:1px solid var(--line-d);padding-bottom:24px}
+    .pillars .grid{grid-template-columns:1fr 1fr;gap:14px}
+    .quality .row, .exp .row{grid-template-columns:1fr;gap:48px}
+    .exp .grid{grid-template-columns:1fr}
+    .why .grid{grid-template-columns:1fr;gap:16px}
+    footer .row{grid-template-columns:1fr;gap:40px}
+    footer .links{grid-template-columns:1fr}
+  }
+  @media (max-width: 600px){
+    .wrap{padding:0 22px}
+    header .right{gap:10px}
+    header .hash{display:none}
+    .hero{padding:80px 0 96px}
+    .pillars .grid{grid-template-columns:1fr}
+    .metrics .grid{grid-template-columns:1fr}
+  }
+</style>
 </head>
-<body class="bg-white text-slate-800 flex flex-col min-h-screen">
+<body>
 
-    <!-- HEADER / HERO SECTION -->
-    <header class="relative bg-white border-b border-gray-100 shadow-sm z-50">
-        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
-            <!-- Logo CDA -->
-            <div class="flex items-center">
-                <!-- Solución robusta: Usando endpoint thumbnail + Fallback a texto si falla -->
-                <img src="https://drive.google.com/thumbnail?id=1UomK2PgHz09yWMXjdLrhDADxWFqbfZE4&sz=w1000" 
-                     alt="CDA Soluciones Confiables" 
-                     onerror="this.style.display='none'; document.getElementById('logo-fallback-text').classList.remove('hidden');"
-                     class="h-12 md:h-16 w-auto object-contain">
-                
-                <!-- Fallback Text (Solo aparece si la imagen falla) -->
-                <div id="logo-fallback-text" class="hidden">
-                    <span class="text-2xl font-bold text-cda-blue tracking-tighter">CDA</span>
-                    <span class="text-xs text-cda-orange font-semibold tracking-wide uppercase block leading-none">Soluciones Confiables</span>
-                </div>
-            </div>
-            <!-- Institutional Navigation / Contact -->
-            <div class="hidden md:flex items-center gap-6 text-sm font-medium text-slate-600">
-                <span>#expertosensoftware</span>
-                <span class="bg-cda-blue text-white px-4 py-1.5 rounded-full text-xs uppercase tracking-wider font-semibold">
-                    Institucional 2026
-                </span>
-            </div>
+<!-- HEADER -->
+<header>
+  <div class="wrap">
+    <div class="bar">
+      <a href="#" class="brand"><img src="assets/cda_logo_40.png" alt="CDA · Soluciones Confiables"/></a>
+      <div class="right">
+        <span class="hash">#expertosensoftware</span>
+        <span class="tag">Institucional · 2026</span>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="blob"></div>
+    <div class="grid-lines"></div>
+    <div class="wrap">
+      <div class="inner">
+        <span class="eyebrow">Desde 1986 · 40 años</span>
+        <h1>
+          Soluciones
+          <b>confiables</b>
+          <em>para un mundo que ya corre con IA.</em>
+        </h1>
+        <p class="lead">
+          Software, Operaciones, Calidad y la nueva <b>Fluidez IA</b>. Cuatro disciplinas que se cruzan en cada proyecto para que tu operación entregue <b>más rápido, con menos fricción</b>.
+        </p>
+        <div class="pills">
+          <div class="pill">
+            <span class="ic">40+</span>
+            <span class="t"><b>Años de trayectoria</b><span>Capital argentino · LATAM</span></span>
+          </div>
+          <div class="pill">
+            <span class="ic">7</span>
+            <span class="t"><b>Empresas · una red</b><span>+600 profesionales IT</span></span>
+          </div>
+          <div class="pill">
+            <span class="ic" style="color:var(--lime-bright);background:var(--navy);width:32px;height:32px;display:flex;align-items:center;justify-content:center;border-radius:6px;font-size:13px">IA</span>
+            <span class="t"><b>Fluidez IA</b><span>Aplicada · generativa · agéntica</span></span>
+          </div>
         </div>
-    </header>
+      </div>
+    </div>
+  </section>
 
-    <main class="flex-grow">
-        <!-- HERO AREA -->
-        <section class="relative pt-16 pb-20 md:pt-24 md:pb-32 overflow-hidden">
-            <!-- Decorative Background Element -->
-            <div class="absolute top-0 right-0 w-1/2 h-full opacity-10 pointer-events-none z-0">
-                <img src="https://drive.google.com/thumbnail?id=1vDq_GDXI27ICa49TRebwZnS8kXinq79_&sz=w1000" 
-                     alt="Decorativo" 
-                     class="w-full h-full object-cover object-left">
-            </div>
-            
-            <div class="container mx-auto px-6 relative z-10">
-                <div class="max-w-4xl">
-                    <div class="inline-flex items-center gap-2 mb-6 border-l-4 border-cda-orange pl-4">
-                        <span class="text-cda-blue font-bold tracking-wide uppercase text-sm">Desde 1986</span>
-                    </div>
-                    
-                    <h1 class="text-4xl md:text-6xl font-bold text-slate-900 leading-tight mb-6">
-                        Soluciones Confiables <br>
-                        <span class="text-cda-blue">para un Mundo Digital.</span>
-                    </h1>
-                    
-                    <p class="text-xl md:text-2xl text-slate-500 font-light mb-8 max-w-2xl leading-relaxed">
-                        Más de 40 años transformando negocios a través de servicios profesionales de IT, asegurando calidad, escalabilidad y compromiso.
-                    </p>
-
-                    <div class="flex flex-wrap gap-4 items-center">
-                        <div class="flex items-center gap-3 bg-slate-50 px-5 py-3 rounded-lg border border-slate-200">
-                            <i class="fa-solid fa-award text-cda-orange text-2xl"></i>
-                            <div>
-                                <span class="block text-slate-900 font-bold leading-none">+40 Años</span>
-                                <span class="text-xs text-slate-500 uppercase tracking-wide">de Trayectoria</span>
-                            </div>
-                        </div>
-                        <div class="flex items-center gap-3 bg-slate-50 px-5 py-3 rounded-lg border border-slate-200">
-                            <i class="fa-solid fa-earth-americas text-cda-blue text-2xl"></i>
-                            <div>
-                                <span class="block text-slate-900 font-bold leading-none">Presencia Regional</span>
-                                <span class="text-xs text-slate-500 uppercase tracking-wide">LATAM & Europa</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- EL GRUPO CDA (METRICS) -->
-        <section class="bg-cda-blue py-16 md:py-20 text-white">
-            <div class="container mx-auto px-6">
-                <div class="mb-12">
-                    <h2 class="text-3xl font-bold mb-2">El Grupo CDA en Cifras</h2>
-                    <p class="text-blue-100 font-light text-lg">Respaldo operativo y escala para grandes desafíos.</p>
-                </div>
-
-                <div class="grid grid-cols-2 md:grid-cols-4 gap-8 md:gap-12 text-center md:text-left">
-                    <div class="border-t border-blue-400 pt-6">
-                        <span class="block text-4xl md:text-5xl font-bold mb-2">+600</span>
-                        <span class="text-sm md:text-base text-blue-100 uppercase tracking-wide font-medium">Profesionales IT</span>
-                    </div>
-                    <div class="border-t border-blue-400 pt-6">
-                        <span class="block text-4xl md:text-5xl font-bold mb-2">+70</span>
-                        <span class="text-sm md:text-base text-blue-100 uppercase tracking-wide font-medium">Empresas Líderes</span>
-                    </div>
-                    <div class="border-t border-blue-400 pt-6">
-                        <span class="block text-4xl md:text-5xl font-bold mb-2">+1.4M</span>
-                        <span class="text-sm md:text-base text-blue-100 uppercase tracking-wide font-medium">Horas Anuales</span>
-                    </div>
-                    <div class="border-t border-blue-400 pt-6">
-                        <span class="block text-4xl md:text-5xl font-bold mb-2">6</span>
-                        <span class="text-sm md:text-base text-blue-100 uppercase tracking-wide font-medium">Sedes Internacionales</span>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- NUESTROS SERVICIOS -->
-        <section class="py-20 bg-slate-50">
-            <div class="container mx-auto px-6">
-                <div class="text-center mb-16 max-w-3xl mx-auto">
-                    <span class="text-cda-orange font-bold uppercase tracking-widest text-xs mb-2 block">Qué Hacemos</span>
-                    <h2 class="text-3xl md:text-4xl font-bold text-slate-900 mb-4">Servicios Integrales de Tecnología</h2>
-                    <p class="text-slate-600">Cubrimos todo el ciclo de vida del desarrollo de software, en todas las tecnologías y para todas las industrias.</p>
-                </div>
-
-                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-                    <!-- Service Card 1 -->
-                    <div class="bg-white p-8 rounded-xl shadow-sm hover:shadow-md transition-shadow duration-300 border-t-4 border-cda-blue group">
-                        <div class="w-12 h-12 bg-blue-50 rounded-lg flex items-center justify-center mb-6 group-hover:bg-cda-blue transition-colors duration-300">
-                            <i class="fa-solid fa-vial-circle-check text-cda-blue text-xl group-hover:text-white transition-colors"></i>
-                        </div>
-                        <h3 class="text-xl font-bold text-slate-900 mb-3">QA & Testing</h3>
-                        <p class="text-slate-600 text-sm leading-relaxed">Aseguramiento de la calidad de software funcional y no funcional. Testing Manual y Automatizado.</p>
-                    </div>
-
-                    <!-- Service Card 2 -->
-                    <div class="bg-white p-8 rounded-xl shadow-sm hover:shadow-md transition-shadow duration-300 border-t-4 border-cda-orange group">
-                        <div class="w-12 h-12 bg-orange-50 rounded-lg flex items-center justify-center mb-6 group-hover:bg-cda-orange transition-colors duration-300">
-                            <i class="fa-solid fa-code text-cda-orange text-xl group-hover:text-white transition-colors"></i>
-                        </div>
-                        <h3 class="text-xl font-bold text-slate-900 mb-3">Software Factory</h3>
-                        <p class="text-slate-600 text-sm leading-relaxed">Desarrollo a medida con metodologías ágiles o tradicionales. Mantenimiento evolutivo y correctivo.</p>
-                    </div>
-
-                    <!-- Service Card 3 -->
-                    <div class="bg-white p-8 rounded-xl shadow-sm hover:shadow-md transition-shadow duration-300 border-t-4 border-cda-blue group">
-                        <div class="w-12 h-12 bg-blue-50 rounded-lg flex items-center justify-center mb-6 group-hover:bg-cda-blue transition-colors duration-300">
-                            <i class="fa-solid fa-people-group text-cda-blue text-xl group-hover:text-white transition-colors"></i>
-                        </div>
-                        <h3 class="text-xl font-bold text-slate-900 mb-3">Staff Augmentation IT</h3>
-                        <p class="text-slate-600 text-sm leading-relaxed">Provisión de talento especializado para integrarse a sus equipos internos. Flexibilidad y escalabilidad.</p>
-                    </div>
-
-                    <!-- Service Card 4 -->
-                    <div class="bg-white p-8 rounded-xl shadow-sm hover:shadow-md transition-shadow duration-300 border-t-4 border-cda-blue group">
-                        <div class="w-12 h-12 bg-blue-50 rounded-lg flex items-center justify-center mb-6 group-hover:bg-cda-blue transition-colors duration-300">
-                            <i class="fa-solid fa-robot text-cda-blue text-xl group-hover:text-white transition-colors"></i>
-                        </div>
-                        <h3 class="text-xl font-bold text-slate-900 mb-3">Automatización de Pruebas</h3>
-                        <p class="text-slate-600 text-sm leading-relaxed">Estrategias de automation para reducir el time-to-market y asegurar la regresión continua.</p>
-                    </div>
-
-                    <!-- Service Card 5 -->
-                    <div class="bg-white p-8 rounded-xl shadow-sm hover:shadow-md transition-shadow duration-300 border-t-4 border-cda-blue group">
-                        <div class="w-12 h-12 bg-blue-50 rounded-lg flex items-center justify-center mb-6 group-hover:bg-cda-blue transition-colors duration-300">
-                            <i class="fa-solid fa-server text-cda-blue text-xl group-hover:text-white transition-colors"></i>
-                        </div>
-                        <h3 class="text-xl font-bold text-slate-900 mb-3">Infraestructura y Soporte</h3>
-                        <p class="text-slate-600 text-sm leading-relaxed">Gestión de entornos, DevOps, Cloud Computing y soporte técnico de nivel 1, 2 y 3.</p>
-                    </div>
-
-                    <!-- Service Card 6 -->
-                    <div class="bg-white p-8 rounded-xl shadow-sm hover:shadow-md transition-shadow duration-300 border-t-4 border-cda-blue group">
-                        <div class="w-12 h-12 bg-blue-50 rounded-lg flex items-center justify-center mb-6 group-hover:bg-cda-blue transition-colors duration-300">
-                            <i class="fa-solid fa-lightbulb text-cda-blue text-xl group-hover:text-white transition-colors"></i>
-                        </div>
-                        <h3 class="text-xl font-bold text-slate-900 mb-3">Consultoría Tecnológica</h3>
-                        <p class="text-slate-600 text-sm leading-relaxed">Diagnósticos, transformación digital y arquitectura de soluciones empresariales.</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- COMPROMISO CON LA CALIDAD -->
-        <section class="py-16 bg-white border-y border-gray-100">
-            <div class="container mx-auto px-6">
-                <div class="flex flex-col md:flex-row items-center justify-between gap-12">
-                    <div class="md:w-1/2">
-                        <h2 class="text-3xl font-bold text-slate-900 mb-6">Compromiso Certificado con la Calidad</h2>
-                        <p class="text-slate-600 mb-6 text-lg leading-relaxed">
-                            En CDA, la calidad no es una promesa, es un proceso auditado. Nuestros procesos de producción de software y servicios cumplen con los más altos estándares internacionales.
-                        </p>
-                        <ul class="space-y-4">
-                            <li class="flex items-start gap-4">
-                                <i class="fa-solid fa-check-circle text-cda-blue mt-1"></i>
-                                <div>
-                                    <strong class="text-slate-800 block">ISO 9001:2015</strong>
-                                    <span class="text-slate-500 text-sm">Sistema de Gestión de Calidad.</span>
-                                </div>
-                            </li>
-                            <li class="flex items-start gap-4">
-                                <i class="fa-solid fa-check-circle text-cda-blue mt-1"></i>
-                                <div>
-                                    <strong class="text-slate-800 block">ISO 90003</strong>
-                                    <span class="text-slate-500 text-sm">Ingeniería de Software y Gestión de Calidad en proyectos IT.</span>
-                                </div>
-                            </li>
-                        </ul>
-                    </div>
-                    <div class="md:w-1/2 bg-slate-50 p-8 rounded-xl border border-slate-100 flex flex-col items-center text-center">
-                        <i class="fa-solid fa-certificate text-6xl text-slate-300 mb-4"></i>
-                        <p class="text-slate-500 italic max-w-sm">"Nuestra certificación abarca el diseño, desarrollo, pruebas, mantenimiento y comercialización de software."</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- EMPRESAS QUE CONFÍAN EN CDA -->
-        <section class="py-20 bg-slate-50">
-            <div class="container mx-auto px-6 text-center">
-                <h2 class="text-2xl md:text-3xl font-bold text-slate-900 mb-4">Empresas que confían en CDA</h2>
-                <p class="text-slate-500 mb-12">Socios estratégicos en diversos sectores e industrias.</p>
-                
-                <!-- AJUSTE: Contenedor más pequeño (max-w-3xl) -->
-                <div class="bg-white rounded-2xl shadow-sm p-6 md:p-10 border border-slate-100 max-w-3xl mx-auto">
-                    <!-- Solución robusta para imagen de clientes -->
-                    <img src="https://drive.google.com/thumbnail?id=1e9G2d9EXEmEugqQERFnB-NdKj2Fmix7z&sz=w1000" 
-                         alt="Clientes y Referencias Comerciales CDA" 
-                         class="w-full h-auto object-contain">
-                </div>
-            </div>
-        </section>
-
-        <!-- ANTECEDENTES Y EXPERIENCIA -->
-        <section class="py-20 bg-white">
-            <div class="container mx-auto px-6">
-                <div class="flex flex-col md:flex-row gap-16">
-                    <div class="md:w-1/3">
-                        <span class="text-cda-orange font-bold uppercase tracking-widest text-xs mb-2 block">Track Record</span>
-                        <h2 class="text-3xl font-bold text-slate-900 mb-6">Experiencia Comprobada</h2>
-                        <p class="text-slate-600 leading-relaxed mb-6">
-                            Hemos acompañado a organizaciones en sus proyectos más críticos, garantizando continuidad operativa y evolución tecnológica.
-                        </p>
-                        <!-- Decorative element usage -->
-                        <div class="h-2 w-24 bg-cda-blue rounded-full"></div>
-                    </div>
-                    
-                    <div class="md:w-2/3 grid grid-cols-1 md:grid-cols-2 gap-6">
-                        <div class="border-l-4 border-slate-200 pl-6 py-2">
-                            <h4 class="font-bold text-lg text-slate-800 mb-2">Banca y Finanzas</h4>
-                            <p class="text-slate-600 text-sm">Proveedores estratégicos de Bancos líderes en LATAM para sistemas Core y canales digitales.</p>
-                        </div>
-                        <div class="border-l-4 border-slate-200 pl-6 py-2">
-                            <h4 class="font-bold text-lg text-slate-800 mb-2">Proyectos Multi-país</h4>
-                            <p class="text-slate-600 text-sm">Gestión centralizada de servicios para corporaciones con presencia regional unificada.</p>
-                        </div>
-                        <div class="border-l-4 border-slate-200 pl-6 py-2">
-                            <h4 class="font-bold text-lg text-slate-800 mb-2">Sistemas Críticos</h4>
-                            <p class="text-slate-600 text-sm">Experiencia en entornos de alta disponibilidad y transaccionalidad crítica.</p>
-                        </div>
-                        <div class="border-l-4 border-slate-200 pl-6 py-2">
-                            <h4 class="font-bold text-lg text-slate-800 mb-2">QA & Testing Office</h4>
-                            <p class="text-slate-600 text-sm">Implementación de oficinas de calidad transversales a toda la organización del cliente.</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- PRESENCIA INTERNACIONAL -->
-        <section class="py-16 bg-cda-dark text-white relative overflow-hidden">
-            <!-- Solución robusta para imagen decorativa de fondo -->
-            <img src="https://drive.google.com/thumbnail?id=1vDq_GDXI27ICa49TRebwZnS8kXinq79_&sz=w1000" 
-                 class="absolute top-0 right-0 w-64 h-full object-cover opacity-5 pointer-events-none" 
-                 alt="">
-
-            <div class="container mx-auto px-6 text-center relative z-10">
-                <h2 class="text-2xl font-bold mb-10">Presencia Regional</h2>
-                <div class="flex flex-wrap justify-center gap-4 md:gap-6">
-                    <!-- AJUSTE: Banderas con iconos reales -->
-                    <div class="bg-slate-800 border border-slate-700 px-6 py-3 rounded-full flex items-center gap-3 hover:border-cda-blue transition-colors">
-                        <img src="https://flagcdn.com/w40/ar.png" srcset="https://flagcdn.com/w80/ar.png 2x" width="24" alt="Argentina">
-                        <span class="text-sm font-medium">Argentina</span>
-                    </div>
-                    <div class="bg-slate-800 border border-slate-700 px-6 py-3 rounded-full flex items-center gap-3 hover:border-cda-blue transition-colors">
-                        <img src="https://flagcdn.com/w40/uy.png" srcset="https://flagcdn.com/w80/uy.png 2x" width="24" alt="Uruguay">
-                        <span class="text-sm font-medium">Uruguay</span>
-                    </div>
-                    <div class="bg-slate-800 border border-slate-700 px-6 py-3 rounded-full flex items-center gap-3 hover:border-cda-blue transition-colors">
-                        <img src="https://flagcdn.com/w40/cl.png" srcset="https://flagcdn.com/w80/cl.png 2x" width="24" alt="Chile">
-                        <span class="text-sm font-medium">Chile</span>
-                    </div>
-                    <div class="bg-slate-800 border border-slate-700 px-6 py-3 rounded-full flex items-center gap-3 hover:border-cda-blue transition-colors">
-                        <img src="https://flagcdn.com/w40/pe.png" srcset="https://flagcdn.com/w80/pe.png 2x" width="24" alt="Perú">
-                        <span class="text-sm font-medium">Perú</span>
-                    </div>
-                    <div class="bg-slate-800 border border-slate-700 px-6 py-3 rounded-full flex items-center gap-3 hover:border-cda-blue transition-colors">
-                        <img src="https://flagcdn.com/w40/mx.png" srcset="https://flagcdn.com/w80/mx.png 2x" width="24" alt="México">
-                        <span class="text-sm font-medium">México</span>
-                    </div>
-                    <div class="bg-slate-800 border border-slate-700 px-6 py-3 rounded-full flex items-center gap-3 hover:border-cda-blue transition-colors">
-                        <img src="https://flagcdn.com/w40/es.png" srcset="https://flagcdn.com/w80/es.png 2x" width="24" alt="España">
-                        <span class="text-sm font-medium">España</span>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- POR QUÉ ELEGIR CDA -->
-        <section class="py-24 bg-gradient-to-br from-white to-blue-50">
-            <div class="container mx-auto px-6">
-                <div class="max-w-4xl mx-auto text-center">
-                    <h2 class="text-3xl md:text-4xl font-bold text-slate-900 mb-12">¿Por qué elegir CDA?</h2>
-                    
-                    <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-12">
-                        <div class="p-6">
-                            <div class="w-14 h-14 bg-white rounded-full flex items-center justify-center mx-auto mb-4 shadow-sm text-cda-blue text-2xl border border-gray-100">
-                                <i class="fa-solid fa-handshake"></i>
-                            </div>
-                            <h3 class="font-bold text-slate-900 mb-2">Relaciones de Largo Plazo</h3>
-                            <p class="text-sm text-slate-600">Priorizamos el vínculo y el entendimiento profundo del negocio del cliente.</p>
-                        </div>
-                        <div class="p-6">
-                            <div class="w-14 h-14 bg-white rounded-full flex items-center justify-center mx-auto mb-4 shadow-sm text-cda-orange text-2xl border border-gray-100">
-                                <i class="fa-solid fa-scale-balanced"></i>
-                            </div>
-                            <h3 class="font-bold text-slate-900 mb-2">Solidez y Escala</h3>
-                            <p class="text-sm text-slate-600">Capacidad para absorber picos de demanda y proyectos de gran envergadura.</p>
-                        </div>
-                        <div class="p-6">
-                            <div class="w-14 h-14 bg-white rounded-full flex items-center justify-center mx-auto mb-4 shadow-sm text-cda-blue text-2xl border border-gray-100">
-                                <i class="fa-solid fa-users-gear"></i>
-                            </div>
-                            <h3 class="font-bold text-slate-900 mb-2">Equipos Estables</h3>
-                            <p class="text-sm text-slate-600">Baja rotación y alta especialización técnica en nuestros profesionales.</p>
-                        </div>
-                    </div>
-
-                    <div class="bg-white px-8 py-6 rounded-lg shadow-sm border-l-4 border-cda-blue inline-block mx-auto">
-                        <p class="text-xl md:text-2xl font-light text-slate-700">
-                            Potenciamos tu negocio con tecnología <span class="font-semibold text-cda-blue">confiable</span>.
-                        </p>
-                    </div>
-                </div>
-            </div>
-        </section>
-    </main>
-
-    <!-- FOOTER INSTITUCIONAL ACTUALIZADO -->
-    <footer class="bg-white border-t border-gray-100 pt-16 pb-8">
-        <div class="container mx-auto px-6">
-            <div class="flex flex-col md:flex-row justify-between items-center md:items-start gap-8 mb-12">
-                <!-- Logo -->
-                <div class="mb-4 md:mb-0">
-                    <img src="https://drive.google.com/thumbnail?id=1UomK2PgHz09yWMXjdLrhDADxWFqbfZE4&sz=w1000" 
-                         alt="CDA Logo Footer" 
-                         class="h-10 opacity-90 grayscale hover:grayscale-0 transition-all duration-300">
-                </div>
-                
-                <!-- Contact Links -->
-                <div class="flex flex-col md:flex-row gap-6 md:gap-12 items-center md:items-start">
-                    
-                    <!-- Website -->
-                    <a href="https://www.cdainfo.com/index" target="_blank" class="group flex items-center gap-3 text-slate-600 hover:text-cda-blue transition-colors">
-                        <div class="w-10 h-10 bg-slate-50 rounded-full flex items-center justify-center group-hover:bg-blue-50 transition-colors">
-                            <i class="fa-solid fa-globe text-lg"></i>
-                        </div>
-                        <div class="text-left">
-                            <span class="block text-xs font-bold uppercase tracking-wider text-slate-400">Sitio Web</span>
-                            <span class="font-medium">www.cda.com.ar</span>
-                        </div>
-                    </a>
-
-                    <!-- LinkedIn -->
-                    <a href="https://www.linkedin.com/company/cda-informatica" target="_blank" class="group flex items-center gap-3 text-slate-600 hover:text-[#0077b5] transition-colors">
-                        <div class="w-10 h-10 bg-slate-50 rounded-full flex items-center justify-center group-hover:bg-blue-50 transition-colors">
-                            <i class="fa-brands fa-linkedin-in text-lg"></i>
-                        </div>
-                        <div class="text-left">
-                            <span class="block text-xs font-bold uppercase tracking-wider text-slate-400">Síguenos</span>
-                            <span class="font-medium">CDA Informática</span>
-                        </div>
-                    </a>
-
-                    <!-- WhatsApp -->
-                    <a href="https://wa.me/5491168762301" target="_blank" class="group flex items-center gap-3 text-slate-600 hover:text-[#25D366] transition-colors">
-                        <div class="w-10 h-10 bg-slate-50 rounded-full flex items-center justify-center group-hover:bg-green-50 transition-colors">
-                            <i class="fa-brands fa-whatsapp text-lg"></i>
-                        </div>
-                        <div class="text-left">
-                            <span class="block text-xs font-bold uppercase tracking-wider text-slate-400">Contacto Directo</span>
-                            <span class="font-medium">Chat WhatsApp</span>
-                        </div>
-                    </a>
-
-                </div>
-            </div>
-
-            <div class="border-t border-gray-100 pt-8 text-center md:text-left flex flex-col md:flex-row justify-between items-center text-sm text-slate-400">
-                <p>&copy; 2026 CDA. Todos los derechos reservados.</p>
-                <p>Propuesta Institucional – Uso Corporativo</p>
-            </div>
+  <!-- METRICS -->
+  <section class="metrics">
+    <div class="blob"></div>
+    <div class="wrap">
+      <span class="eyebrow lime">El grupo CDA en cifras</span>
+      <h2>Respaldo operativo<b>para desafíos grandes.</b></h2>
+      <p class="sub">Una sola red de talento IT trabajando como equipo extendido de tus operaciones.</p>
+      <div class="grid">
+        <div class="k">
+          <div class="n">+<b>600</b></div>
+          <div class="l">Profesionales IT</div>
+          <div class="d">Equipo propio · estructura full-time.</div>
         </div>
-    </footer>
+        <div class="k">
+          <div class="n">+<b>70</b></div>
+          <div class="l">Clientes activos</div>
+          <div class="d">Bancos, telcos, retail, industria, gobierno.</div>
+        </div>
+        <div class="k">
+          <div class="n">+<b>1.4M</b></div>
+          <div class="l">Horas anuales</div>
+          <div class="d">Capacidad de delivery sostenida y auditada.</div>
+        </div>
+        <div class="k">
+          <div class="n"><b>6</b></div>
+          <div class="l">Sedes internacionales</div>
+          <div class="d">AR · UY · CL · PE · MX · ES.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4D PILARES -->
+  <section class="pillars">
+    <div class="wrap">
+      <div class="head">
+        <span class="eyebrow">Qué hacemos · Las 4D</span>
+        <h2>Cuatro pilares.<b>Una sola promesa.</b><em>Soluciones confiables, end-to-end.</em></h2>
+      </div>
+      <div class="grid">
+        <div class="px">
+          <span class="num">01</span>
+          <h4>Desarrollo<br/>de Software</h4>
+          <p>Fábrica, Staff Augmentation y Software Factory. Metodologías ágiles o tradicionales, mantenimiento evolutivo y correctivo.</p>
+          <div class="stack"><span>Agile</span><span>DevOps</span><span>CI/CD</span><span>Cloud</span></div>
+        </div>
+        <div class="px">
+          <span class="num">02</span>
+          <h4>Operaciones<br/>IT</h4>
+          <p>Mesa de servicios, monitoreo, soporte L1–L3, gestión de infraestructura y cloud. Acuerdos de nivel de servicio medibles.</p>
+          <div class="stack"><span>Service Desk</span><span>SRE</span><span>Cloud Ops</span><span>SLA</span></div>
+        </div>
+        <div class="px">
+          <span class="num">03</span>
+          <h4>Calidad<br/>&amp; Testing</h4>
+          <p>Aseguramiento funcional y no funcional, automatización, performance, accesibilidad y seguridad. Oficina QA transversal.</p>
+          <div class="stack"><span>Automation</span><span>Performance</span><span>Security</span></div>
+        </div>
+        <div class="px">
+          <span class="ribbon">El cuarto pilar</span>
+          <span class="num">04</span>
+          <h4>Fluidez IA</h4>
+          <p>RPA + Automatización · IA aplicada, generativa y agéntica · Data Science. Agentes con guardrails y observabilidad.</p>
+          <div class="stack"><span>RPA</span><span>GenAI</span><span>Agéntica</span><span>Data</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CALIDAD -->
+  <section class="quality">
+    <div class="wrap">
+      <div class="row">
+        <div>
+          <span class="eyebrow">Compromiso con la calidad</span>
+          <h2>La calidad no se promete,<b>se audita.</b></h2>
+          <p class="lead">Nuestros procesos de producción de software y servicios cumplen con los más altos estándares internacionales. Auditados internamente y por tercero, cada tres años.</p>
+          <ul>
+            <li>
+              <span class="ic">ISO</span>
+              <div>
+                <strong>ISO 9001:2015</strong>
+                <span>Sistema de gestión de calidad sobre todo el ciclo de provisión de servicios IT.</span>
+              </div>
+            </li>
+            <li>
+              <span class="ic">90K</span>
+              <div>
+                <strong>ISO/IEC 90003</strong>
+                <span>Ingeniería de software y gestión de calidad aplicada a proyectos IT.</span>
+              </div>
+            </li>
+          </ul>
+        </div>
+        <div class="card">
+          <div class="blob"></div>
+          <div class="ix">Alcance certificado</div>
+          <p class="q">Diseño, desarrollo, pruebas, mantenimiento, soporte y <b>comercialización</b> de software y servicios IT.</p>
+          <div class="sig">CDA Informática S.A. · Capital Argentino · 1986</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CLIENTES -->
+  <section class="clients">
+    <div class="wrap">
+      <span class="eyebrow">Confianza ganada</span>
+      <h2>Empresas que<b>confían en CDA.</b></h2>
+      <p class="sub">Socios estratégicos en banca, telco, retail, industria y administración pública.</p>
+      <div class="card">
+        <img src="assets/clientes_cda.png" alt="Clientes y referencias comerciales CDA" onerror="this.style.display='none';this.parentElement.innerHTML='<div style=&quot;font-family:var(--fm);font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--ink-3);padding:48px 0&quot;>+70 clientes activos · LATAM</div>'"/>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCIA -->
+  <section class="exp">
+    <div class="wrap">
+      <div class="row">
+        <div>
+          <span class="eyebrow">Track record</span>
+          <h2>Experiencia<b>comprobada.</b></h2>
+          <p class="lead">Acompañamos a organizaciones en sus proyectos más críticos, garantizando continuidad operativa y evolución tecnológica.</p>
+          <div class="bar"></div>
+        </div>
+        <div class="grid">
+          <div class="t">
+            <span class="ix">01 · Banca</span>
+            <h4>Banca &amp; Finanzas</h4>
+            <p>Proveedores estratégicos de bancos líderes en LATAM para sistemas core y canales digitales.</p>
+          </div>
+          <div class="t">
+            <span class="ix">02 · Multi-país</span>
+            <h4>Proyectos regionales</h4>
+            <p>Gestión centralizada de servicios para corporaciones con presencia regional unificada.</p>
+          </div>
+          <div class="t">
+            <span class="ix">03 · Críticos</span>
+            <h4>Sistemas de misión crítica</h4>
+            <p>Entornos de alta disponibilidad y transaccionalidad sostenida bajo SLA.</p>
+          </div>
+          <div class="t">
+            <span class="ix">04 · QA Office</span>
+            <h4>QA &amp; Testing Office</h4>
+            <p>Oficinas de calidad transversales a toda la organización del cliente, con métricas y gobernanza.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GEO -->
+  <section class="geo">
+    <div class="blob"></div>
+    <div class="wrap">
+      <div class="inner">
+        <span class="eyebrow lime">Presencia regional</span>
+        <h2>Una red<b>en seis países.</b></h2>
+        <p class="sub">Operamos como una sola red de talento IT con cobertura LATAM &amp; Europa.</p>
+        <div class="countries">
+          <span class="c hq"><img src="https://flagcdn.com/w40/ar.png" alt=""/>Argentina <span class="badge">HQ</span></span>
+          <span class="c"><img src="https://flagcdn.com/w40/uy.png" alt=""/>Uruguay</span>
+          <span class="c"><img src="https://flagcdn.com/w40/cl.png" alt=""/>Chile</span>
+          <span class="c"><img src="https://flagcdn.com/w40/pe.png" alt=""/>Perú</span>
+          <span class="c"><img src="https://flagcdn.com/w40/mx.png" alt=""/>México</span>
+          <span class="c"><img src="https://flagcdn.com/w40/es.png" alt=""/>España</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- POR QUÉ -->
+  <section class="why">
+    <div class="wrap">
+      <div class="head">
+        <span class="eyebrow">Por qué CDA</span>
+        <h2>Lo que <b>nos diferencia.</b></h2>
+      </div>
+      <div class="grid">
+        <div class="pt">
+          <span class="ix">01 · Vínculo</span>
+          <h4>Relaciones de largo plazo</h4>
+          <p>Priorizamos el vínculo y el entendimiento profundo del negocio del cliente. Un Delivery Manager dedicado por cuenta.</p>
+        </div>
+        <div class="pt">
+          <span class="ix">02 · Escala</span>
+          <h4>Solidez y capacidad</h4>
+          <p>Estructura para absorber picos de demanda y proyectos de gran envergadura sin perder previsibilidad.</p>
+        </div>
+        <div class="pt">
+          <span class="ix">03 · Talento</span>
+          <h4>Equipos estables</h4>
+          <p>Baja rotación, planes de carrera y alta especialización técnica. Programa de retención activo.</p>
+        </div>
+      </div>
+      <div class="quote">
+        <div class="mark">“</div>
+        <div class="q">Potenciamos tu negocio con tecnología <b>confiable</b> y la <em>fluidez</em> que pide la nueva década.</div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- FOOTER -->
+<footer>
+  <div class="wrap">
+    <div class="row">
+      <div class="brand">
+        <img src="assets/cda_logo_40.png" alt="CDA"/>
+        <p>CDA Informática S.A. · Capital argentino. 40 años acompañando a bancos, telcos, industrias y administraciones de LATAM.</p>
+      </div>
+      <div class="links">
+        <a href="https://www.cdainfo.com" target="_blank" rel="noopener" class="lnk">
+          <span class="ic">WEB</span>
+          <span class="t"><span class="l">Sitio Web</span><span class="v">cdainfo.com</span></span>
+        </a>
+        <a href="https://www.linkedin.com/company/cda-informatica" target="_blank" rel="noopener" class="lnk">
+          <span class="ic">in</span>
+          <span class="t"><span class="l">Síguenos</span><span class="v">CDA Informática</span></span>
+        </a>
+        <a href="https://wa.me/5491168762301" target="_blank" rel="noopener" class="lnk">
+          <span class="ic">WA</span>
+          <span class="t"><span class="l">Contacto directo</span><span class="v">WhatsApp</span></span>
+        </a>
+      </div>
+    </div>
+    <div class="bot">
+      <span>© 2026 CDA · Todos los derechos reservados</span>
+      <span>Uso corporativo · Información institucional</span>
+    </div>
+  </div>
+</footer>
 
 </body>
-
 </html>
